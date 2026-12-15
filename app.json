@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Моя кухня",
+    "slug": "mealplanner-almau",
+    "version": "1.0.0",
+    "android": {
+      "package": "kz.almau.mealplanner.team3"
+    },
+    "ios": {
+      "bundleIdentifier": "kz.almau.mealplanner.team3"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Снять фото блюда для отзыва",
+          "photosPermission": "Выбрать фото блюда для отзыва",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
