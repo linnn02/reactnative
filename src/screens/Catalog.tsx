@@ -92,3 +92,8 @@ export function Search() {
     {!catalog.loading && catalog.failed>0 && rows.length>0 && <Button light title="Загрузить недостающие рецепты" onPress={retry}/>}
   </View>}/>;
 }
+export function Favorites() {
+  const data = useAppSelector(x => x.library.favorites);
+  return <Grid data={data} header={<Text style={s.h}>Избранное · {data.length}</Text>} empty={<Message text="Откройте рецепт и нажмите «В избранное», чтобы сохранить его здесь." />} />;
+}
+
